@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+adversarial-robustness-toolbox
+Pillow
+python-multipart
+numpy
+pyngrok
